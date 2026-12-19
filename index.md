@@ -1,6 +1,6 @@
 # Throwzone Privacy Policy
 
-Effective December 1, 2026
+Effective December 18, 2026
 
 Throwzone is the app Throwzone Academy uses to schedule lessons and to show players and their families their training records. JW Throwzone Academy runs Throwzone Academy and the app, and is "we" in this policy.
 
@@ -46,6 +46,7 @@ Account and sign-in:
 - A log of account events, such as a code issued, an account activated, a password reset, a sign-in email changed or an account deleted. It holds times and internal ID numbers.
 - The IP address and the type of device or app used, which our hosting provider records when you sign in and in its server logs.
 - A count of sign-in code attempts per network address, which blocks guessing. Our server keeps a shortened, hashed form of the address and clears the counts after about a day.
+- If you allow notifications, a notification token Apple issues for your device, so we can deliver them. Signing out removes it. Apple delivers the notifications.
 
 Staff accounts hold the staff member's name and email.
 
@@ -61,7 +62,7 @@ The app does not collect location, contacts, advertising identifiers, or anythin
 - To keep track of packages and payments
 - To keep accounts secure and fix problems
 
-In the app, the contact email is a sign-in name. The app sends no email, text messages or push notifications. Players cannot post publicly or message anyone through the app.
+In the app, the contact email is a sign-in name.The app sends no email or text messages. If you allow notifications, the app sends lesson reminders, schedule changes and announcements from your coach. You can turn each kind off in the app's notification settings or in iOS Settings. Players cannot post publicly or message anyone through the app.
 
 ## Who we share it with
 
