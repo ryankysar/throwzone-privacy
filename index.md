@@ -1,6 +1,6 @@
 # Throwzone Privacy Policy
 
-Effective December 18, 2026
+Effective December 21, 2026
 
 Throwzone is the app Throwzone Academy uses to schedule lessons and to show players and their families their training records. JW Throwzone Academy runs Throwzone Academy and the app, and is "we" in this policy.
 
@@ -12,10 +12,11 @@ This policy covers the Throwzone app for iPhone and iPad, in TestFlight and on t
 - We do not sell information, show ads or track you across other apps and websites.
 - The app contains no analytics or advertising software.
 - A parent or guardian can see, correct or delete a child's information by asking us.
+- Every family that uses the app can see a record board with each player's name and best fastball speed. Nothing else about a player is shown to other families.
 
 ## What we collect
 
-Our staff create every player record. The app asks a family for three things: an activation code we hand over in person, a password, and the lessons they want to book or cancel.
+Our staff create every player record. The app asks a family for three things: an activation code we hand over in person, a password, and the lessons they want to book or cancel. A family can also add a photo of the player. The photo is optional.
 
 Player profile, entered by staff:
 
@@ -23,12 +24,14 @@ Player profile, entered by staff:
 - Contact email, usually a parent's. It is optional, but a family needs one to sign in.
 - Birth date, school and team, each optional
 - Throwing hand, pitch types, the field size the player pitches on, and whether the player is in the advanced class
+- A profile photo, if our staff or the family adds one. Only our staff and the player's own family can see it.
 
 Training records:
 
 - Lessons and classes booked, attended, missed or cancelled
 - Pitch speeds a coach records and the coach's notes for the family
 - Lesson videos our staff upload
+- Drills a coach assigns to the player, with the coach's notes on them
 - TrackMan reports, meaning the PDF and the pitch measurements in it, such as speed, spin and movement
 - Coach notes meant for staff, and an injury flag with an optional note. Only staff see these in the app.
 
@@ -52,12 +55,13 @@ Staff accounts hold the staff member's name and email.
 
 On your device, the app saves your sign-in and the first names it greets you with in the iOS Keychain. They stay on that device, and signing out removes them. The app never saves your password.
 
-The app does not collect location, contacts, advertising identifiers, or anything from your camera, microphone or photo library. Staff pick lesson videos through Apple's file and photo pickers, which hand the app only the chosen video.
+The app does not collect location, contacts or advertising identifiers, and it does not use your camera or microphone. Staff pick lesson and drill videos through Apple's file and photo pickers, and staff or families pick a player's photo the same way. The pitcher's hand the app only the item you choose, never the rest of your photo library.
 
 ## How we use it
 
 - To schedule lessons and classes, and to let families book and cancel them
-- To show families a player's lessons, notes, videos, TrackMan reports and remaining lessons
+-  To show families a player's lessons, notes, videos, drills, TrackMan reports and remaining lessons
+- To show the record board, which lists each player's name and best fastball speed to our staff and to every family that uses the app
 - To coach the player, which includes tracking progress and knowing about an injury
 - To keep track of packages and payments
 - To keep accounts secure and fix problems
@@ -66,7 +70,7 @@ In the app, the contact email is a sign-in name.The app sends no email or text m
 
 ## Who we share it with
 
-We do not sell information or share it for advertising. A family's login sees only its own players. Other families cannot see your player, even in a shared class.
+We do not sell information or share it for advertising. A family's login opens only its own players' records. The one exception is the record board: every family that uses the app can see each player's full name and best fastball speed. The board shows nothing else. Other families cannot see your player's photo, lessons, notes, videos or reports, even in a shared class.
 
 These companies and people handle information for us:
 
@@ -79,7 +83,7 @@ We may also disclose information when the law requires it or to protect someone'
 ## Storage and security
 
 - The app talks to our servers only over encrypted HTTPS connections.
-- Our server checks every request. A family login reads only the players linked to it, and the server never sends staff notes or injury notes to a family login.
+- Our server checks every request. A family login reads only the players linked to it, plus the names and speeds on the record board. The server never sends staff notes or injury notes to a family login.
 - Videos and reports sit in private storage. A video link stops working after one hour.
 - Activation and recovery codes work once and expire after 30 minutes. We hand them over in person.
 - Resetting a password or deleting a login signs that login out on every device.
@@ -90,9 +94,9 @@ No system is perfectly secure. Tell us if you think someone else has used your a
 
 We keep a player's records while the player trains with us. After that we keep them until a parent, guardian or adult player asks us to delete them, or until we remove them ourselves. We do not delete records automatically.
 
-You can delete your login in the app. Open your account, choose Delete account and enter your password. That permanently removes the login's email and password, signs you out everywhere and cancels any unused codes. It does not delete player records, because those are the facility's training and business records. The contact email stays on the player's profile. If the player keeps training, we can issue a new code, which creates a new login.
+You can delete your login in the app. Open your account, choose Delete account and enter your password. That permanently removes the login's email and password, signs you out everywhere and cancels any unused codes. It does not delete player records, because those are the facility's training and business records.The one exception is the player's photo, which we delete once no family login is linked to that player. The contact email stays on the player's profile. If the player keeps training, we can issue a new code, which creates a new login.
 
-To delete a player's records, ask us. We then permanently remove the player's profile, packages, private lesson bookings, lessons with their notes, videos and TrackMan reports.
+To delete a player's records, ask us. We then permanently remove the player's profile and photo, packages, private lesson bookings, assigned drills, lessons with their notes, videos and TrackMan reports. The player's name also leaves the record board.
 
 After a deletion we still keep:
 
@@ -109,6 +113,7 @@ Most of our players are under 18, and some are under 13.
 - A parent or guardian gives consent on that sign-up form before we create a record for a child under 13.
 - We hand the activation code to the family in person. For a child under 13, the login belongs to the parent or guardian.
 - The app does not ask a child for personal information, and it has no ads, no tracking and no way to contact other users.
+- The record board shows a player's full name and best fastball speed to the other families that use the app. This includes players under 13.
 - We collect only what we use to schedule and coach the player.
 
 A parent or guardian can at any time:
